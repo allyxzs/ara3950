@@ -1,0 +1,10 @@
+name: ara3950
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Subscription Sweep Planner — financial planner for subscriptions & recurring bills with adjustable goals, deadlines and priorities (ARA 3950, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3950:
+    main: src/main.cr
