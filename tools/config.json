@@ -1,0 +1,33 @@
+{
+ "n": 3950,
+ "name": "Subscription Sweep Planner",
+ "function": "financial planner for subscriptions & recurring bills with adjustable goals, deadlines and priorities",
+ "palette": "#fda4af",
+ "layout": "bench",
+ "port": 39500,
+ "defaults": [
+  2400.0,
+  300.0,
+  200.0,
+  12.0
+ ],
+ "result": [
+  2100.0,
+  175.0,
+  2700.0,
+  12.5
+ ],
+ "inputs": [
+  "Goal amount",
+  "Already set aside",
+  "Monthly contribution",
+  "Months until the deadline"
+ ],
+ "outputs": [
+  "Still to set aside",
+  "Monthly amount needed",
+  "Projected at deadline (current pace)",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"42\" cy=\"60\" r=\"24\" fill=\"none\" stroke=\"#fda4af\" stroke-width=\"9\"/><path d=\"M62 60 H106 M92 60 V80 M106 60 V86\" stroke=\"#fda4af\" stroke-width=\"9\"/></svg>"
+}
